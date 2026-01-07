@@ -50,10 +50,10 @@ while True:
 
     for face_encoding in face_encodings:
         matches = face_recognition.compare_faces(
-    known_face_encodings,
-    face_encoding,
-    tolerance=0.55
-)
+        known_face_encodings,
+        face_encoding,
+        tolerance=0.55
+        )
 
         face_distance = face_recognition.face_distance(known_face_encodings, face_encoding)
         best_match_index = np.argmin(face_distance)
