@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+venv/
+env/
+.venv/
+face39/
+
+faces/*.jpg
+faces/*.png
+faces/*.jpeg
+
+*.csv
+
